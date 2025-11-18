@@ -1,0 +1,39 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Data and databases (avoid committing large or sensitive files)
+# Note: module sample data folders are intentionally tracked; remove the next line
+# if you want to ignore all data/ folders instead.
+*.sqlite3
+*.db
+
+# Logs and env
+*.log
+.env
+
+# Notebook output (optional)
+*.nbconvert.ipynb
+
